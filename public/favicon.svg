@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#8B5CF6"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
+      <stop offset="0%" stop-color="#CBE4FA" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
     </linearGradient>
   </defs>
-  <rect width="32" height="32" rx="8" fill="#050505"/>
-  <text x="16" y="22" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="16" fill="url(#g)">W4</text>
+  <rect width="64" height="64" rx="16" fill="url(#g)" />
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2" />
+  <text x="32" y="42" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="25" fill="#070B14" letter-spacing="-1">W4</text>
 </svg>

@@ -1,13 +1,13 @@
 {
-  "name": "WEB4TG Studio — Telegram Mini Apps для бизнеса",
+  "name": "WEB4TG — Telegram Mini Apps для бизнеса в СНГ",
   "short_name": "WEB4TG",
-  "description": "Разработка премиальных Telegram Mini Apps: интернет-магазины, доставка, бронирование, AI-агенты",
+  "description": "Разработка премиальных Telegram Mini Apps: магазины одежды, кроссовок, техники Apple, салоны красоты и B2B.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050505",
-  "theme_color": "#8B5CF6",
+  "background_color": "#CBE4FA",
+  "theme_color": "#CBE4FA",
   "orientation": "portrait-primary",
-  "categories": ["business", "productivity"],
+  "categories": ["business", "shopping", "productivity"],
   "lang": "ru",
   "icons": [
     {
@@ -15,12 +15,6 @@
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
     }
   ]
 }

@@ -1,5 +1,5 @@
-import App from '@/App';
+import { HomeExperience } from '@/components/HomeExperience';
 
-export default function Home() {
-  return <App />;
+export default function HomePage() {
+  return <HomeExperience />;
 }
